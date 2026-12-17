@@ -1,0 +1,13 @@
+LOG REPORT
+Total lines: 20
+Total words: 116
+Total characters: 961
+INFO: 12
+WARNING: 4
+ERROR: 4
+Top 5 words:
+  request : 5
+  user : 4
+  successful : 4
+  processed : 4
+  successfully : 4

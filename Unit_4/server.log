@@ -1,0 +1,20 @@
+2026-12-01 09:00:01 INFO Server started
+2026-12-01 09:05:10 INFO User login successful
+2026-12-01 09:10:22 WARNING Disk usage high
+2026-12-01 09:15:45 ERROR Database connection failed
+2026-12-01 09:20:03 INFO Request processed successfully
+2026-12-01 09:25:30 INFO User login successful
+2026-12-01 09:30:12 WARNING Slow response detected
+2026-12-01 09:35:50 ERROR Request timeout error
+2026-12-01 09:40:09 INFO Request processed successfully
+2026-12-01 09:45:33 INFO Backup completed
+2026-12-01 09:50:14 WARNING Disk usage high
+2026-12-01 09:55:41 INFO User logout successful
+2026-12-01 10:00:02 ERROR Database connection failed
+2026-12-01 10:05:27 INFO Request processed successfully
+2026-12-01 10:10:48 INFO Cache refreshed
+2026-12-01 10:15:19 WARNING Retry attempt failed
+2026-12-01 10:20:36 INFO User login successful
+2026-12-01 10:25:55 INFO Backup completed
+2026-12-01 10:30:08 ERROR File not found
+2026-12-01 10:35:44 INFO Request processed successfully
